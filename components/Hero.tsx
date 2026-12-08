@@ -23,7 +23,7 @@ const folders: Folder[] = [
     desc: "Proyek kuliah Sistem Informasi, termasuk manajemen proyek TI dan studi kasus." },
   { id: "ada", src: "/assets/F_ADA.png", title: "Apple Developer Academy", left: 168, top: 275, w: 76,
     desc: "Perjalanan belajar di Apple Developer Academy: challenge, tim, dan aplikasi Swift.", target: "#projects" },
-  { id: "sandwich", src: "/assets/A_Swich.png", label: "Sandwich.png", title: "Seputar Nay", left: 686, top: 232, w: 80,
+  { id: "sandwich", src: "/assets/A_Swich.png", label: "Sandwich.png", title: "Seputar Nay", left: 686, top: 245, w: 80,
     desc: "Fun fact: Nay suka sandwich, kopi, dan merancang hal-hal kecil yang bikin orang senyum." },
 ];
 
@@ -36,7 +36,8 @@ export default function Hero() {
 
   return (
     <section className="relative px-3 pb-6 pt-14 sm:px-6">
-      <div className="relative mx-auto w-full max-w-[1000px]" style={{ aspectRatio: `${W} / 390`, containerType: "inline-size" }}>
+      <div className="relative mx-auto w-full max-w-[1000px]" style={{ paddingBottom: `${(390 / W) * 100}%` }}>
+        <div className="absolute inset-0" style={{ containerType: "inline-size" }}>
         {/* Judul Porto + folio */}
         <div className="absolute left-[15.5%] top-[15%] z-20 select-none">
           <h1 className="text-[9.6cqw] font-extrabold leading-[.9] tracking-tight">Porto</h1>
@@ -73,6 +74,7 @@ export default function Hero() {
             {f.label && <span className="mt-1 text-[clamp(6px,1.1vw,11px)] text-black/80">{f.label}</span>}
           </motion.button>
         ))}
+        </div>
       </div>
 
       <div className="relative z-20 mt-2 max-sm:[zoom:0.66] max-md:[zoom:0.8]"><Dock /></div>

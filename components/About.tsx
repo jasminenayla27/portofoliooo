@@ -62,24 +62,26 @@ export default function About() {
   return (
     <section id="about" className="px-4 pb-28 pt-16 sm:px-6">
       {/* DESKTOP: kanvas melayang */}
-      <motion.div {...reveal} className="relative mx-auto hidden w-full max-w-[1000px] md:block" style={{ aspectRatio: "925 / 440" }}>
-        <img src="/assets/A_Photo.png" alt="Nay di Photo Booth" className="absolute left-[7%] top-[4.5%] w-[34.5%]" draggable={false} />
+      <div className="relative mx-auto hidden w-full max-w-[1000px] md:block" style={{ paddingBottom: `${(405 / 925) * 100}%` }}>
+      <motion.div {...reveal} className="absolute inset-0">
+        <img src="/assets/A_Photo.png" alt="Nay di Photo Booth" className="absolute left-[7%] top-[4.9%] w-[34.5%]" draggable={false} />
         <motion.img
           src="/assets/A_Option.png" alt="" draggable={false}
-          initial={{ opacity: 0, x: -10 }} whileInView={{ opacity: 1, x: 0 }} transition={{ delay: 0.4 }}
-          className="absolute left-[30.5%] top-[43%] w-[15%]"
+          initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.4 }}
+          className="absolute left-[30.5%] top-[46.7%] z-20 w-[15%]"
         />
         <motion.img
           src="/assets/A_Name.png" alt="Hi ! I'm Nay !!!!!" draggable={false}
-          initial={{ scale: 0.6, opacity: 0 }} whileInView={{ scale: 1, opacity: 1 }}
+          initial={{ scale: 0.6, opacity: 0 }} animate={{ scale: 1, opacity: 1 }}
           transition={{ type: "spring", stiffness: 260, damping: 16, delay: 0.3 }}
           style={{ originX: 0.1, originY: 1 }}
-          className="absolute left-[38.5%] top-[-4%] z-10 w-[26%]"
+          className="absolute left-[38.5%] top-[-4.3%] z-10 w-[26%]"
         />
-        <p className="absolute left-[45%] top-[14.5%] w-[46%] text-[clamp(13px,1.9vw,19px)] leading-[1.55]">{BIO}.</p>
-        <SkillWindow className="absolute left-[10.5%] top-[67%] w-[49%]" />
-        <Team className="absolute left-[62.5%] top-[57%] h-[40%] w-[34%]" />
+        <p className="absolute left-[45%] top-[15.8%] w-[46%] text-[clamp(13px,1.9vw,19px)] leading-[1.55]">{BIO}.</p>
+        <SkillWindow className="absolute left-[10.5%] top-[60.5%] w-[49%]" />
+        <Team className="absolute left-[62.5%] top-[49.6%] h-[43.5%] w-[34%]" />
       </motion.div>
+      </div>
 
       {/* MOBILE: tersusun vertikal */}
       <div className="mx-auto flex max-w-md flex-col items-center gap-6 md:hidden">
