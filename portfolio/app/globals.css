@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; overflow-x: hidden; }
+body { background: #fff; color: #111; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+::selection { background: #b9d7ff; }
+
+.glass { background: rgba(255,255,255,.55); backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%); }
+.mac-shadow { box-shadow: 0 10px 40px rgba(0,0,0,.18), 0 0 0 .5px rgba(0,0,0,.12); }
